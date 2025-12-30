@@ -1,0 +1,244 @@
+D:\CLASS\DOAN_CS1\CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.AssemblyReference.cache
+D:\CLASS\DOAN_CS1\CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.Properties.Resources.resources
+D:\CLASS\DOAN_CS1\CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.GenerateResource.cache
+D:\CLASS\DOAN_CS1\CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.CoreCompileInputs.cache
+D:\CLASS\DOAN_CS1\CHTC\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.exe.config
+D:\CLASS\DOAN_CS1\CHTC\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.exe
+D:\CLASS\DOAN_CS1\CHTC\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.pdb
+D:\CLASS\DOAN_CS1\CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.exe
+D:\CLASS\DOAN_CS1\CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.pdb
+D:\CLASS\DOAN_CS1\CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.CustomerManagementForm.resources
+D:\CLASS\DOAN_CS1\CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.MainForm.resources
+D:\CLASS\DOAN_CS1\CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.OrderManagementForm.resources
+D:\CLASS\DOAN_CS1\CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.ProductManagementForm.resources
+D:\CLASS\DOAN_CS1\CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.SupplierManagementForm.resources
+D:\CLASS\DOAN_CS1\CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.ReportForm.resources
+D:\CLASS\DOAN_CS1\CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.LoginForm.resources
+D:\CLASS\DOAN_CS1\CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.UserManagementForm.resources
+D:\CLASS\DOAN_CS1\CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.AdminMainForm.resources
+D:\CLASS\DOAN_CS1\CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.EmployeeMainForm.resources
+D:\CLASS\DOAN_CS1\CHTC - Copy\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.exe.config
+D:\CLASS\DOAN_CS1\CHTC - Copy\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.exe
+D:\CLASS\DOAN_CS1\CHTC - Copy\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.pdb
+D:\CLASS\DOAN_CS1\CHTC - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.AssemblyReference.cache
+D:\CLASS\DOAN_CS1\CHTC - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.AdminMainForm.resources
+D:\CLASS\DOAN_CS1\CHTC - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.CustomerManagementForm.resources
+D:\CLASS\DOAN_CS1\CHTC - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.EmployeeMainForm.resources
+D:\CLASS\DOAN_CS1\CHTC - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.LoginForm.resources
+D:\CLASS\DOAN_CS1\CHTC - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.MainForm.resources
+D:\CLASS\DOAN_CS1\CHTC - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.OrderManagementForm.resources
+D:\CLASS\DOAN_CS1\CHTC - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.ProductManagementForm.resources
+D:\CLASS\DOAN_CS1\CHTC - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.Properties.Resources.resources
+D:\CLASS\DOAN_CS1\CHTC - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.ReportForm.resources
+D:\CLASS\DOAN_CS1\CHTC - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.SupplierManagementForm.resources
+D:\CLASS\DOAN_CS1\CHTC - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.UserManagementForm.resources
+D:\CLASS\DOAN_CS1\CHTC - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.GenerateResource.cache
+D:\CLASS\DOAN_CS1\CHTC - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.CoreCompileInputs.cache
+D:\CLASS\DOAN_CS1\CHTC - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.exe
+D:\CLASS\DOAN_CS1\CHTC - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.pdb
+D:\CLASS\DOAN_CS1\CHTC_CS1\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.exe.config
+D:\CLASS\DOAN_CS1\CHTC_CS1\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.exe
+D:\CLASS\DOAN_CS1\CHTC_CS1\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.pdb
+D:\CLASS\DOAN_CS1\CHTC_CS1\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.AssemblyReference.cache
+D:\CLASS\DOAN_CS1\CHTC_CS1\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.AdminMainForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.CustomerManagementForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.EmployeeMainForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.LoginForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.OrderManagementForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.ProductManagementForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.Properties.Resources.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.ReportForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.SupplierManagementForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.UserManagementForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.GenerateResource.cache
+D:\CLASS\DOAN_CS1\CHTC_CS1\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.CoreCompileInputs.cache
+D:\CLASS\DOAN_CS1\CHTC_CS1\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.exe
+D:\CLASS\DOAN_CS1\CHTC_CS1\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.pdb
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2)\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.exe.config
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2)\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.exe
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2)\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.pdb
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2)\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.AssemblyReference.cache
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2)\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.AdminMainForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2)\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.CustomerManagementForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2)\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.EmployeeMainForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2)\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.LoginForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2)\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.OrderManagementForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2)\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.ProductManagementForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2)\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.Properties.Resources.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2)\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.ReportForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2)\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.SupplierManagementForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2)\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.UserManagementForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2)\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.GenerateResource.cache
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2)\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.CoreCompileInputs.cache
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2)\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.exe
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2)\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.pdb
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2)\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.SummaryForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2)\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.RegisterForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2)\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.EmployeeProfileForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2) - sualai2\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.AssemblyReference.cache
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2) - sualai2\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.AdminMainForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2) - sualai2\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.CustomerManagementForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2) - sualai2\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.EmployeeMainForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2) - sualai2\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.EmployeeProfileForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2) - sualai2\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.LoginForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2) - sualai2\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.OrderManagementForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2) - sualai2\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.ProductManagementForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2) - sualai2\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.Properties.Resources.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2) - sualai2\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.RegisterForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2) - sualai2\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.SummaryForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2) - sualai2\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.SupplierManagementForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2) - sualai2\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.UserManagementForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2) - sualai2\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.GenerateResource.cache
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2) - sualai2\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.CoreCompileInputs.cache
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2) - sualai2\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.exe
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2) - sualai2\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.pdb
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2) - sualai2\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.exe.config
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2) - sualai2\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.exe
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2) - sualai2\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.pdb
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2) - sualai2\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.ReportForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2) - sualai2\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.InvoiceForm.resources
+D:\CLASS\DOAN_CS1\CHTC_CS1 - Copy (bản 2) - sualai2\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.ProductViewForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.exe.config
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.exe
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.pdb
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.AssemblyReference.cache
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.AdminMainForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.CustomerManagementForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.EmployeeMainForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.EmployeeProfileForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.InvoiceForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.LoginForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.OrderManagementForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.ProductManagementForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.ProductViewForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.Properties.Resources.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.RegisterForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.ReportForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.SummaryForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.SupplierManagementForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.UserManagementForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.GenerateResource.cache
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.CoreCompileInputs.cache
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.exe
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.pdb
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.exe.config
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.exe
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.pdb
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.AssemblyReference.cache
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.AdminMainForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.CustomerManagementForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.EmployeeMainForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.EmployeeProfileForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.InvoiceForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.LoginForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.OrderManagementForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.ProductManagementForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.ProductViewForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.Properties.Resources.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.RegisterForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.ReportForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.SummaryForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.SupplierManagementForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.UserManagementForm.resources
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.GenerateResource.cache
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.CoreCompileInputs.cache
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.exe
+D:\CLASS\DOAN_CS1\cbi_nop\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.pdb
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.exe.config
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.exe
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.pdb
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.AssemblyReference.cache
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.AdminMainForm.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.CustomerManagementForm.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.EmployeeMainForm.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.EmployeeProfileForm.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.InvoiceForm.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.LoginForm.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.OrderManagementForm.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.ProductManagementForm.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.ProductViewForm.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.Properties.Resources.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.RegisterForm.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.ReportForm.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.SummaryForm.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.SupplierManagementForm.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.UserManagementForm.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.GenerateResource.cache
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.CoreCompileInputs.cache
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.exe
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.pdb
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\BCrypt.Net-Next.dll
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\System.Buffers.dll
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\System.Memory.dll
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\System.Numerics.Vectors.dll
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\BCrypt.Net-Next.xml
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\System.Buffers.xml
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\System.Memory.xml
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\System.Numerics.Vectors.xml
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN - Copy\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_.29E067B1.Up2Date
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.exe.config
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.exe
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.pdb
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\BCrypt.Net-Next.dll
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\System.Buffers.dll
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\System.Memory.dll
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\System.Numerics.Vectors.dll
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\BCrypt.Net-Next.xml
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\System.Buffers.xml
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\System.Memory.xml
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\System.Numerics.Vectors.xml
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.AssemblyReference.cache
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.AdminMainForm.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.CustomerManagementForm.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.EmployeeMainForm.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.InvoiceForm.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.LoginForm.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.OrderManagementForm.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.ProductManagementForm.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.Properties.Resources.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.ReportForm.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.SummaryForm.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.SupplierManagementForm.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.UserManagementForm.resources
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.GenerateResource.cache
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.CoreCompileInputs.cache
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_.29E067B1.Up2Date
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.exe
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.pdb
+D:\CLASS\DOAN_CS1\DOAN_CS1_HOANTHIEN\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.InventoryManagementForm.resources
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.exe.config
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.exe
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\CuaHang_TraiCay.pdb
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\BCrypt.Net-Next.dll
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\System.Buffers.dll
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\System.Memory.dll
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\System.Numerics.Vectors.dll
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\BCrypt.Net-Next.xml
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\System.Buffers.xml
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\System.Memory.xml
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\System.Numerics.Vectors.xml
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.AssemblyReference.cache
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.AdminMainForm.resources
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.CustomerManagementForm.resources
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.EmployeeMainForm.resources
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.InventoryManagementForm.resources
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.InvoiceForm.resources
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.LoginForm.resources
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.OrderManagementForm.resources
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.ProductManagementForm.resources
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.Properties.Resources.resources
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.ReportForm.resources
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.SummaryForm.resources
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.SupplierManagementForm.resources
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\FruitStoreManagement.UserManagementForm.resources
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.GenerateResource.cache
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.csproj.CoreCompileInputs.cache
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_.29E067B1.Up2Date
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.exe
+D:\Đồ Án Cơ Sở 1 _CHTC\CuaHang_TraiCay\CuaHang_TraiCay\obj\Debug\CuaHang_TraiCay.pdb

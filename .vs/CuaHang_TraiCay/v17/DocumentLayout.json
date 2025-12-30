@@ -1,0 +1,476 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|d:\\\u0111\u1ED3 \u00E1n c\u01A1 s\u1EDF 1 _chtc\\cuahang_traicay\\cuahang_traicay\\productmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\productmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\reportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\reportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\personalaccountmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\personalaccountmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\reportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\reportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\inventorymanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\inventorymanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\inventorymanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\inventorymanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\customermanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\customermanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\employeemainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\employeemainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\inventorymanagementform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\inventorymanagementform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\reportform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\reportform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\productmanagementform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\productmanagementform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\adminmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\adminmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\personalaccountmanagementform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\personalaccountmanagementform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\employeemainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\employeemainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\personalaccountmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\personalaccountmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\usermanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\usermanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\suppliermanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\suppliermanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\ordermanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\ordermanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\invoiceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\invoiceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\adminmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\adminmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\summaryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\summaryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\summaryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\summaryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\productmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\productmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\employeemainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\employeemainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\adminmainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\adminmainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\cuahang_traicay\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25933A80-7D7F-499C-BF19-FFADAF34C3F4}|CuaHang_TraiCay\\CuaHang_TraiCay.csproj|solutionrelative:cuahang_traicay\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReportForm.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\ReportForm.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\ReportForm.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\ReportForm.cs",
+              "RelativeToolTip": "CuaHang_TraiCay\\ReportForm.cs",
+              "ViewState": "AgIAAA8BAAAAAAAAAAAQwEgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T01:39:17.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductManagementForm.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\ProductManagementForm.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\ProductManagementForm.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\ProductManagementForm.cs",
+              "RelativeToolTip": "CuaHang_TraiCay\\ProductManagementForm.cs",
+              "ViewState": "AgIAADoCAAAAAAAAAAAAADEDAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T23:43:16.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InventoryManagementForm.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\InventoryManagementForm.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\InventoryManagementForm.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\InventoryManagementForm.cs [Design]",
+              "RelativeToolTip": "CuaHang_TraiCay\\InventoryManagementForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T08:38:00.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReportForm.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\ReportForm.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\ReportForm.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\ReportForm.cs [Design]",
+              "RelativeToolTip": "CuaHang_TraiCay\\ReportForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T18:47:09.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InventoryManagementForm.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\InventoryManagementForm.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\InventoryManagementForm.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\InventoryManagementForm.cs",
+              "RelativeToolTip": "CuaHang_TraiCay\\InventoryManagementForm.cs",
+              "ViewState": "AgIAAGQBAAAAAAAAAAAAwJUBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T08:38:11.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PersonalAccountManagementForm.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\PersonalAccountManagementForm.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\PersonalAccountManagementForm.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\PersonalAccountManagementForm.cs",
+              "RelativeToolTip": "CuaHang_TraiCay\\PersonalAccountManagementForm.cs",
+              "ViewState": "AgIAALYAAAAAAAAAAAAAAMgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T01:44:27.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomerManagementForm.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\CustomerManagementForm.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\CustomerManagementForm.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\CustomerManagementForm.cs",
+              "RelativeToolTip": "CuaHang_TraiCay\\CustomerManagementForm.cs",
+              "ViewState": "AgIAAHEBAAAAAAAAAAAuwK4BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T01:31:47.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeeMainForm.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\EmployeeMainForm.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\EmployeeMainForm.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\EmployeeMainForm.cs",
+              "RelativeToolTip": "CuaHang_TraiCay\\EmployeeMainForm.cs",
+              "ViewState": "AgIAAHwBAAAAAAAAAAAAAHwBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T19:01:36.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InventoryManagementForm.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\InventoryManagementForm.Designer.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\InventoryManagementForm.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\InventoryManagementForm.Designer.cs",
+              "RelativeToolTip": "CuaHang_TraiCay\\InventoryManagementForm.Designer.cs",
+              "ViewState": "AgIAAG8BAAAAAAAAAAAqwHkBAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T08:38:22.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductManagementForm.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\ProductManagementForm.Designer.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\ProductManagementForm.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\ProductManagementForm.Designer.cs",
+              "RelativeToolTip": "CuaHang_TraiCay\\ProductManagementForm.Designer.cs",
+              "ViewState": "AgIAADUCAAAAAAAAAAAowEoCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T00:35:45.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ReportForm.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\ReportForm.Designer.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\ReportForm.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\ReportForm.Designer.cs",
+              "RelativeToolTip": "CuaHang_TraiCay\\ReportForm.Designer.cs",
+              "ViewState": "AgIAAGEBAAAAAAAAAAAqwHgBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T13:02:36.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdminMainForm.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\AdminMainForm.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\AdminMainForm.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\AdminMainForm.cs",
+              "RelativeToolTip": "CuaHang_TraiCay\\AdminMainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T18:42:05.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PersonalAccountManagementForm.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\PersonalAccountManagementForm.Designer.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\PersonalAccountManagementForm.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\PersonalAccountManagementForm.Designer.cs",
+              "RelativeToolTip": "CuaHang_TraiCay\\PersonalAccountManagementForm.Designer.cs",
+              "ViewState": "AgIAAD8BAAAAAAAAAAAmwG4BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T01:44:57.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserManagementForm.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\UserManagementForm.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\UserManagementForm.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\UserManagementForm.cs",
+              "RelativeToolTip": "CuaHang_TraiCay\\UserManagementForm.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T01:41:18.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmployeeMainForm.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\EmployeeMainForm.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\EmployeeMainForm.cs",
+              "ToolTip": "D:\\CLASS\\DOAN_CS1\\DOAN_CS1_HOANTHIEN\\CuaHang_TraiCay\\CuaHang_TraiCay\\EmployeeMainForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\CLASS\\DOAN_CS1\\DOAN_CS1_HOANTHIEN\\CuaHang_TraiCay\\CuaHang_TraiCay\\EmployeeMainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T01:31:36.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PersonalAccountManagementForm.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\PersonalAccountManagementForm.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\PersonalAccountManagementForm.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\PersonalAccountManagementForm.cs [Design]",
+              "RelativeToolTip": "CuaHang_TraiCay\\PersonalAccountManagementForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T01:44:21.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SupplierManagementForm.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\SupplierManagementForm.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\SupplierManagementForm.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\SupplierManagementForm.cs",
+              "RelativeToolTip": "CuaHang_TraiCay\\SupplierManagementForm.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T01:41:14.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrderManagementForm.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\OrderManagementForm.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\OrderManagementForm.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\OrderManagementForm.cs",
+              "RelativeToolTip": "CuaHang_TraiCay\\OrderManagementForm.cs",
+              "ViewState": "AgIAABIBAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T01:38:03.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "InvoiceForm.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\InvoiceForm.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\InvoiceForm.cs",
+              "ToolTip": "D:\\CLASS\\DOAN_CS1\\DOAN_CS1_HOANTHIEN\\CuaHang_TraiCay\\CuaHang_TraiCay\\InvoiceForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\CLASS\\DOAN_CS1\\DOAN_CS1_HOANTHIEN\\CuaHang_TraiCay\\CuaHang_TraiCay\\InvoiceForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T01:37:04.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AdminMainForm.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\AdminMainForm.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\AdminMainForm.cs",
+              "ToolTip": "D:\\CLASS\\DOAN_CS1\\DOAN_CS1_HOANTHIEN\\CuaHang_TraiCay\\CuaHang_TraiCay\\AdminMainForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\CLASS\\DOAN_CS1\\DOAN_CS1_HOANTHIEN\\CuaHang_TraiCay\\CuaHang_TraiCay\\AdminMainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T01:31:22.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\LoginForm.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\LoginForm.cs",
+              "ToolTip": "D:\\CLASS\\DOAN_CS1\\DOAN_CS1_HOANTHIEN\\CuaHang_TraiCay\\CuaHang_TraiCay\\LoginForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\CLASS\\DOAN_CS1\\DOAN_CS1_HOANTHIEN\\CuaHang_TraiCay\\CuaHang_TraiCay\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T01:31:11.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\LoginForm.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\LoginForm.Designer.cs",
+              "RelativeToolTip": "CuaHang_TraiCay\\LoginForm.Designer.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAowJ4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T01:28:33.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SummaryForm.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\SummaryForm.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\SummaryForm.cs",
+              "ToolTip": "D:\\CLASS\\DOAN_CS1\\DOAN_CS1_HOANTHIEN\\CuaHang_TraiCay\\CuaHang_TraiCay\\SummaryForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\CLASS\\DOAN_CS1\\DOAN_CS1_HOANTHIEN\\CuaHang_TraiCay\\CuaHang_TraiCay\\SummaryForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T00:46:49.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\LoginForm.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\LoginForm.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\LoginForm.cs",
+              "RelativeToolTip": "CuaHang_TraiCay\\LoginForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T00:26:59.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SummaryForm.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\SummaryForm.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\SummaryForm.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\SummaryForm.cs",
+              "RelativeToolTip": "CuaHang_TraiCay\\SummaryForm.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAowKgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T18:36:42.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ProductManagementForm.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\ProductManagementForm.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\ProductManagementForm.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\ProductManagementForm.cs [Design]",
+              "RelativeToolTip": "CuaHang_TraiCay\\ProductManagementForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T20:03:53.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EmployeeMainForm.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\EmployeeMainForm.Designer.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\EmployeeMainForm.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\EmployeeMainForm.Designer.cs",
+              "RelativeToolTip": "CuaHang_TraiCay\\EmployeeMainForm.Designer.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAuwKAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T18:57:18.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AdminMainForm.Designer.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\AdminMainForm.Designer.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\AdminMainForm.Designer.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\AdminMainForm.Designer.cs",
+              "RelativeToolTip": "CuaHang_TraiCay\\AdminMainForm.Designer.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAuwKIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T18:42:08.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\Program.cs",
+              "RelativeDocumentMoniker": "CuaHang_TraiCay\\Program.cs",
+              "ToolTip": "D:\\\u0110\u1ED3 \u00C1n C\u01A1 S\u1EDF 1 _CHTC\\CuaHang_TraiCay\\CuaHang_TraiCay\\Program.cs",
+              "RelativeToolTip": "CuaHang_TraiCay\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T19:40:07.706Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
